@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Alina Huong Chu — Web3 Growth Marketing & Partnership Specialist</title>
+<meta name="description" content="Alina Huong Chu — Web3 Growth Marketing & Partnership Specialist. 3+ years across 15 blockchain ecosystems. $2M+ trading volume, $1.5M ARB secured, 10× MAU growth."/>
+<style>
+  /* ── Reset & Base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #080B18;
+    color: #E2E8F0;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── CSS Variables ── */
+  :root {
+    --purple: #7C3AED;
+    --purple-light: #9F67FF;
+    --cyan: #06B6D4;
+    --cyan-light: #67E8F9;
+    --gold: #F59E0B;
+    --bg-0: #080B18;
+    --bg-1: #0F1220;
+    --bg-2: #141830;
+    --bg-card: #161B2E;
+    --border: rgba(124,58,237,0.2);
+    --text-1: #F0F4FF;
+    --text-2: #CBD5E1;
+    --text-3: #8892B0;
+    --radius: 14px;
+    --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  /* ── Scrollbar ── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg-0); }
+  ::-webkit-scrollbar-thumb { background: var(--purple); border-radius: 3px; }
+
+  /* ── Nav ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 2.5rem;
+    background: rgba(8,11,24,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(124,58,237,0.15);
+    transition: var(--transition);
+  }
+  .nav-logo {
+    font-size: 1.1rem; font-weight: 700; color: var(--text-1);
+    text-decoration: none; letter-spacing: -0.02em;
+  }
+  .nav-logo span { color: var(--purple-light); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: var(--text-3); text-decoration: none; font-size: 0.9rem;
+    font-weight: 500; transition: color var(--transition);
+    letter-spacing: 0.01em;
+  }
+  .nav-links a:hover { color: var(--cyan-light); }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--purple), var(--cyan));
+    color: white; border: none; padding: 0.5rem 1.4rem;
+    border-radius: 50px; font-size: 0.875rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    transition: opacity var(--transition), transform var(--transition);
+    white-space: nowrap;
+  }
+  .nav-cta:hover { opacity: 0.85; transform: translateY(-1px); }
+
+  /* ── Hero ── */
+  #hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 7rem 2.5rem 4rem;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(124,58,237,0.18) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 40% at 80% 60%, rgba(6,182,212,0.08) 0%, transparent 60%),
+                var(--bg-0);
+    position: relative; overflow: hidden;
+  }
+  .hero-grid {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 340px;
+    gap: 4rem; align-items: center; width: 100%;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(124,58,237,0.15); border: 1px solid rgba(124,58,237,0.35);
+    color: var(--purple-light); padding: 0.35rem 1rem;
+    border-radius: 50px; font-size: 0.8rem; font-weight: 600;
+    margin-bottom: 1.25rem; letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .hero-badge::before { content: "●"; color: var(--cyan); font-size: 0.6rem; }
+  .hero-name {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 800; line-height: 1.1;
+    color: var(--text-1); letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+  }
+  .hero-name .highlight {
+    background: linear-gradient(135deg, var(--purple-light), var(--cyan-light));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-title {
+    font-size: 1.1rem; color: var(--cyan-light); font-weight: 600;
+    margin-bottom: 1.25rem; letter-spacing: 0.01em;
+  }
+  .hero-desc {
+    font-size: 1rem; color: var(--text-2); max-width: 560px;
+    margin-bottom: 2rem; line-height: 1.8;
+  }
+  .hero-desc strong { color: var(--text-1); }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--purple), #5B21B6);
+    color: white; padding: 0.75rem 1.75rem; border-radius: 50px;
+    font-weight: 700; font-size: 0.95rem; text-decoration: none;
+    transition: var(--transition); box-shadow: 0 4px 20px rgba(124,58,237,0.4);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,58,237,0.5); }
+  .btn-outline {
+    border: 2px solid rgba(6,182,212,0.4); color: var(--cyan-light);
+    padding: 0.75rem 1.75rem; border-radius: 50px;
+    font-weight: 600; font-size: 0.95rem; text-decoration: none;
+    transition: var(--transition);
+  }
+  .btn-outline:hover { background: rgba(6,182,212,0.1); border-color: var(--cyan-light); }
+
+  /* Photo card */
+  .hero-photo-wrap {
+    display: flex; justify-content: center; align-items: center;
+  }
+  .hero-photo-ring {
+    width: 280px; height: 280px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--cyan));
+    padding: 4px;
+    box-shadow: 0 0 60px rgba(124,58,237,0.35), 0 0 120px rgba(6,182,212,0.1);
+    animation: pulse-ring 3s ease-in-out infinite;
+  }
+  @keyframes pulse-ring {
+    0%, 100% { box-shadow: 0 0 60px rgba(124,58,237,0.35), 0 0 120px rgba(6,182,212,0.1); }
+    50%       { box-shadow: 0 0 80px rgba(124,58,237,0.55), 0 0 160px rgba(6,182,212,0.2); }
+  }
+  .hero-photo-inner {
+    width: 100%; height: 100%; border-radius: 50%;
+    background: var(--bg-1);
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-photo-inner img {
+    width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+  }
+  .hero-photo-placeholder {
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    color: var(--text-3); font-size: 0.85rem; text-align: center; padding: 1.5rem;
+  }
+  .hero-photo-placeholder svg { opacity: 0.3; }
+
+  /* Floating dots */
+  .dots { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .dot {
+    position: absolute; border-radius: 50%;
+    background: radial-gradient(circle, rgba(124,58,237,0.6), transparent);
+    animation: float 8s ease-in-out infinite;
+  }
+  .dot:nth-child(1) { width: 300px; height: 300px; top: 10%; left: -5%; animation-delay: 0s; opacity: 0.15; }
+  .dot:nth-child(2) { width: 200px; height: 200px; bottom: 15%; right: 10%; animation-delay: 2s; opacity: 0.1;
+    background: radial-gradient(circle, rgba(6,182,212,0.6), transparent); }
+  .dot:nth-child(3) { width: 150px; height: 150px; top: 40%; right: 30%; animation-delay: 4s; opacity: 0.08; }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-30px) scale(1.05); }
+  }
+
+  /* ── Section shared ── */
+  section { padding: 5rem 2.5rem; }
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+  .section-label {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    color: var(--purple-light); font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.75rem;
+  }
+  .section-label::before, .section-label::after {
+    content: ""; display: block; width: 24px; height: 1px;
+    background: var(--purple-light);
+  }
+  .section-title {
+    font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800;
+    color: var(--text-1); letter-spacing: -0.02em; margin-bottom: 0.75rem;
+    line-height: 1.2;
+  }
+  .section-sub {
+    font-size: 1rem; color: var(--text-3); max-width: 600px;
+    margin-bottom: 3rem;
+  }
+
+  /* ── Stats ── */
+  #stats {
+    background: var(--bg-1);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 3.5rem 2.5rem;
+  }
+  .stats-grid {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 2rem;
+  }
+  .stat-card {
+    text-align: center; padding: 1.5rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: var(--transition);
+    position: relative; overflow: hidden;
+  }
+  .stat-card::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--purple), var(--cyan));
+    opacity: 0; transition: opacity var(--transition);
+  }
+  .stat-card:hover { transform: translateY(-4px); border-color: rgba(124,58,237,0.4); }
+  .stat-card:hover::before { opacity: 1; }
+  .stat-number {
+    font-size: 2.25rem; font-weight: 800; line-height: 1;
+    background: linear-gradient(135deg, var(--purple-light), var(--cyan-light));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; margin-bottom: 0.4rem;
+  }
+  .stat-label { font-size: 0.8rem; color: var(--text-3); font-weight: 600; letter-spacing: 0.03em; }
+  .stat-icon { font-size: 1.4rem; margin-bottom: 0.5rem; }
+
+  /* ── About ── */
+  #about { background: var(--bg-0); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: start;
+  }
+  .about-text p { color: var(--text-2); margin-bottom: 1.1rem; font-size: 1rem; }
+  .about-text strong { color: var(--text-1); }
+  .about-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+  .tag {
+    padding: 0.35rem 0.9rem; border-radius: 50px;
+    font-size: 0.8rem; font-weight: 600;
+    background: rgba(124,58,237,0.12); border: 1px solid rgba(124,58,237,0.3);
+    color: var(--purple-light); transition: var(--transition);
+  }
+  .tag:hover { background: rgba(124,58,237,0.25); }
+  .tag.cyan {
+    background: rgba(6,182,212,0.1); border-color: rgba(6,182,212,0.3);
+    color: var(--cyan-light);
+  }
+  .about-links { display: flex; flex-direction: column; gap: 1rem; }
+  .about-link-card {
+    display: flex; align-items: center; gap: 1rem;
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1rem 1.25rem;
+    text-decoration: none; transition: var(--transition);
+    color: var(--text-2); font-size: 0.9rem;
+  }
+  .about-link-card:hover { border-color: rgba(124,58,237,0.4); transform: translateX(4px); color: var(--text-1); }
+  .about-link-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .about-link-card .label { font-size: 0.75rem; color: var(--text-3); display: block; }
+  .about-link-card .value { font-weight: 600; color: var(--text-1); }
+  .testimonials { margin-top: 2rem; }
+  .testimonial {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-left: 3px solid var(--purple);
+    border-radius: var(--radius); padding: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .testimonial p { font-size: 0.9rem; color: var(--text-2); font-style: italic; margin-bottom: 0.6rem; }
+  .testimonial-author { font-size: 0.8rem; font-weight: 700; color: var(--purple-light); }
+
+  /* ── Timeline ── */
+  #experience { background: var(--bg-1); }
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: ""; position: absolute; left: 0; top: 8px; bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--purple), var(--cyan), transparent);
+    border-radius: 2px;
+  }
+  .tl-item { position: relative; margin-bottom: 2.5rem; }
+  .tl-dot {
+    position: absolute; left: -2.35rem; top: 6px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--cyan));
+    border: 2px solid var(--bg-1);
+    box-shadow: 0 0 12px rgba(124,58,237,0.5);
+    transition: var(--transition);
+  }
+  .tl-item:hover .tl-dot { transform: scale(1.4); }
+  .tl-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.5rem;
+    transition: var(--transition);
+  }
+  .tl-card:hover { border-color: rgba(124,58,237,0.4); transform: translateX(4px); }
+  .tl-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.25rem; flex-wrap: wrap; gap: 0.5rem; }
+  .tl-company { font-size: 1rem; font-weight: 800; color: var(--text-1); }
+  .tl-date {
+    font-size: 0.75rem; color: var(--purple-light); font-weight: 700;
+    background: rgba(124,58,237,0.12); border: 1px solid rgba(124,58,237,0.25);
+    padding: 0.2rem 0.7rem; border-radius: 50px; white-space: nowrap;
+  }
+  .tl-role { font-size: 0.9rem; color: var(--cyan-light); font-weight: 600; margin-bottom: 0.75rem; }
+  .tl-bullets { list-style: none; }
+  .tl-bullets li {
+    font-size: 0.9rem; color: var(--text-2); padding: 0.2rem 0 0.2rem 1.25rem;
+    position: relative;
+  }
+  .tl-bullets li::before {
+    content: "▸"; position: absolute; left: 0;
+    color: var(--purple-light); font-size: 0.75rem;
+  }
+  .tl-bullets li strong { color: var(--text-1); }
+  .tl-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+  .chip {
+    font-size: 0.72rem; padding: 0.2rem 0.65rem; border-radius: 50px;
+    background: rgba(6,182,212,0.08); border: 1px solid rgba(6,182,212,0.2);
+    color: var(--cyan-light); font-weight: 600;
+  }
+
+  /* ── Projects ── */
+  #projects { background: var(--bg-0); }
+  .projects-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+  .proj-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.75rem;
+    transition: var(--transition); position: relative; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .proj-card::after {
+    content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--purple), var(--cyan));
+    opacity: 0; transition: opacity var(--transition);
+  }
+  .proj-card:hover { transform: translateY(-6px); border-color: rgba(124,58,237,0.45); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+  .proj-card:hover::after { opacity: 1; }
+  .proj-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; }
+  .proj-emoji { font-size: 1.75rem; }
+  .proj-year {
+    font-size: 0.72rem; color: var(--text-3); font-weight: 700;
+    background: var(--bg-2); padding: 0.2rem 0.6rem; border-radius: 50px;
+    letter-spacing: 0.05em;
+  }
+  .proj-title { font-size: 1.05rem; font-weight: 800; color: var(--text-1); margin-bottom: 0.4rem; }
+  .proj-company { font-size: 0.8rem; color: var(--purple-light); font-weight: 600; margin-bottom: 0.75rem; }
+  .proj-desc { font-size: 0.875rem; color: var(--text-2); line-height: 1.7; margin-bottom: 1rem; flex-grow: 1; }
+  .proj-results {
+    background: rgba(124,58,237,0.08); border: 1px solid rgba(124,58,237,0.2);
+    border-radius: 10px; padding: 0.75rem 1rem; margin-bottom: 1rem;
+  }
+  .proj-results-title { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--purple-light); font-weight: 700; margin-bottom: 0.4rem; }
+  .proj-result-item { font-size: 0.85rem; color: var(--text-1); }
+  .proj-result-item + .proj-result-item { margin-top: 0.25rem; }
+  .proj-result-item .num { color: var(--cyan-light); font-weight: 800; }
+  .proj-link {
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    font-size: 0.8rem; color: var(--cyan); font-weight: 600; text-decoration: none;
+    transition: color var(--transition);
+  }
+  .proj-link:hover { color: var(--cyan-light); }
+  .proj-role-tag {
+    display: inline-block; font-size: 0.72rem; padding: 0.2rem 0.65rem;
+    border-radius: 50px; background: rgba(245,158,11,0.1);
+    border: 1px solid rgba(245,158,11,0.3); color: #FCD34D; font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  /* ── Skills ── */
+  #skills { background: var(--bg-1); }
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+  .skill-group {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.5rem;
+    transition: var(--transition);
+  }
+  .skill-group:hover { border-color: rgba(124,58,237,0.35); }
+  .skill-group-title {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.85rem; font-weight: 800; color: var(--text-1);
+    margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .skill-group-icon { font-size: 1.1rem; }
+  .skill-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .skill-pill {
+    font-size: 0.78rem; padding: 0.28rem 0.75rem; border-radius: 50px;
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+    color: var(--text-2); font-weight: 500; transition: var(--transition);
+  }
+  .skill-pill:hover { background: rgba(124,58,237,0.15); border-color: rgba(124,58,237,0.35); color: var(--purple-light); }
+
+  /* ── Awards ── */
+  #awards { background: var(--bg-0); }
+  .awards-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+  .award-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.25rem 1.5rem;
+    display: flex; align-items: flex-start; gap: 1rem;
+    transition: var(--transition);
+  }
+  .award-card:hover { border-color: rgba(245,158,11,0.35); transform: translateY(-3px); }
+  .award-icon { font-size: 1.5rem; flex-shrink: 0; margin-top: 0.1rem; }
+  .award-title { font-size: 0.9rem; font-weight: 700; color: var(--text-1); margin-bottom: 0.2rem; }
+  .award-detail { font-size: 0.8rem; color: var(--text-3); }
+
+  /* ── CTA ── */
+  #contact {
+    background: radial-gradient(ellipse 80% 60% at 50% 100%, rgba(124,58,237,0.2) 0%, transparent 70%), var(--bg-0);
+    text-align: center; padding: 5rem 2.5rem;
+  }
+  .contact-inner { max-width: 600px; margin: 0 auto; }
+  #contact .section-title { margin-bottom: 1rem; font-size: clamp(1.8rem, 3vw, 2.5rem); }
+  #contact .section-sub { margin-bottom: 2.5rem; color: var(--text-2); max-width: 100%; font-size: 1rem; }
+  .contact-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; }
+  .social-row { display: flex; gap: 1rem; justify-content: center; }
+  .social-link {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--text-3); text-decoration: none; font-size: 1rem;
+    transition: var(--transition); background: var(--bg-card);
+  }
+  .social-link:hover { border-color: var(--purple); color: var(--purple-light); transform: translateY(-2px); }
+
+  /* ── Footer ── */
+  footer {
+    background: var(--bg-1); border-top: 1px solid var(--border);
+    text-align: center; padding: 1.5rem;
+    font-size: 0.8rem; color: var(--text-3);
+  }
+  footer a { color: var(--purple-light); text-decoration: none; }
+
+  /* ── Responsive ── */
+  @media(max-width: 768px) {
+    nav { padding: 0.9rem 1.25rem; }
+    .nav-links { display: none; }
+    .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    .hero-photo-wrap { justify-content: center; order: -1; }
+    .hero-photo-ring { width: 200px; height: 200px; }
+    .hero-actions { justify-content: center; }
+    .about-grid { grid-template-columns: 1fr; }
+    section { padding: 3.5rem 1.25rem; }
+    #stats { padding: 2.5rem 1.25rem; }
+  }
+
+  /* ── Animate on scroll ── */
+  .reveal {
+    opacity: 0; transform: translateY(28px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Alina <span>Chu</span></a>
+  <ul class="nav-links">
+    <li><a href="#stats">Impact</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+  </ul>
+  <a href="mailto:alina.chu0201@gmail.com" class="nav-cta">Let's Talk →</a>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="dots">
+    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+  </div>
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge">Available for new opportunities</div>
+      <h1 class="hero-name">
+        <span class="highlight">Alina Huong Chu</span>
+      </h1>
+      <p class="hero-title">Web3 Growth Marketing &amp; Partnership Specialist</p>
+      <p class="hero-desc">
+        <strong>3+ years</strong> driving measurable growth across <strong>15+ blockchain ecosystems.</strong>
+        I turn DeFi projects into market leaders — through data-driven campaigns, high-ROI KOL partnerships,
+        and SEO-optimised content that converts.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="mailto:alina.chu0201@gmail.com" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-ring">
+        <div class="hero-photo-inner">
+          <!-- Save your photo as "alina_photo.jpg" in the same folder as this HTML file -->
+          <img src="alina_photo.jpg" alt="Alina Huong Chu" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="hero-photo-placeholder" style="display:none;">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            <span>Save photo as<br/>alina_photo.jpg</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="stat-card reveal">
+      <div class="stat-icon">📈</div>
+      <div class="stat-number" data-target="10" data-suffix="×">0×</div>
+      <div class="stat-label">MAU Increase</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-1">
+      <div class="stat-icon">💰</div>
+      <div class="stat-number" data-prefix="$" data-target="2" data-suffix="M+">$0</div>
+      <div class="stat-label">Trading Volume Generated</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-2">
+      <div class="stat-icon">🏆</div>
+      <div class="stat-number" data-prefix="$" data-target="1.5" data-suffix="M ARB">$0</div>
+      <div class="stat-label">Grants Secured</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-3">
+      <div class="stat-icon">🤝</div>
+      <div class="stat-number" data-target="100" data-suffix="+">0+</div>
+      <div class="stat-label">Global KOLs Managed</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-4">
+      <div class="stat-icon">⛓️</div>
+      <div class="stat-number" data-target="15" data-suffix="+">0+</div>
+      <div class="stat-label">Blockchain Ecosystems</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-1">
+      <div class="stat-icon">📣</div>
+      <div class="stat-number" data-target="17" data-suffix="K">0K</div>
+      <div class="stat-label">Wallets Activated</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-2">
+      <div class="stat-icon">✍️</div>
+      <div class="stat-number" data-target="1000" data-suffix="+">0+</div>
+      <div class="stat-label">Articles Published</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-3">
+      <div class="stat-icon">🎯</div>
+      <div class="stat-number" data-target="30" data-suffix="%">0%</div>
+      <div class="stat-label">KOL Cost Reduction</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">Who I am</div>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Hey, I'm Alina — a Web3 growth marketer and partnership specialist based in Vietnam.
+          I bridge the gap between <strong>crypto-native communities</strong> and <strong>mainstream finance audiences</strong>,
+          having worked across DeFi protocols, regulated forex brokers, and blockchain launchpads.
+        </p>
+        <p>
+          My superpower is turning ambitious campaigns into <strong>measurable results</strong>: whether that's
+          securing $1.5M in ARB grants through delegate outreach, generating $2M+ trading volume
+          through a viral campaign, or maintaining <strong>consistent partnership revenue in a bear market</strong>.
+        </p>
+        <p>
+          I've managed and sold promotional packages to 100+ global and local KOLs, negotiated
+          cost-saving deals, and built lasting B2B relationships across the Sui, Arbitrum,
+          Solana, Scroll, and Polygon ecosystems.
+        </p>
+        <div class="about-tags">
+          <span class="tag">DeFi Marketing</span>
+          <span class="tag">KOL Management</span>
+          <span class="tag">Partnership Sales</span>
+          <span class="tag cyan">SEO Strategy</span>
+          <span class="tag cyan">Content Strategy</span>
+          <span class="tag cyan">On-Chain Analytics</span>
+          <span class="tag">Community Growth</span>
+          <span class="tag">Campaign Management</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="about-links">
+          <a href="mailto:alina.chu0201@gmail.com" class="about-link-card">
+            <div class="about-link-icon" style="background:rgba(124,58,237,0.15);">✉️</div>
+            <div><span class="label">Email</span><span class="value">alina.chu0201@gmail.com</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/alina-chu-marketing-specialist/" target="_blank" class="about-link-card">
+            <div class="about-link-icon" style="background:rgba(6,182,212,0.1);">💼</div>
+            <div><span class="label">LinkedIn</span><span class="value">alina-chu-marketing-specialist</span></div>
+          </a>
+          <a href="https://x.com/alinachu2512" target="_blank" class="about-link-card">
+            <div class="about-link-icon" style="background:rgba(255,255,255,0.06);">𝕏</div>
+            <div><span class="label">X / Twitter</span><span class="value">@alinachu2512</span></div>
+          </a>
+          <a href="https://t.me/ElyssaJuuuu" target="_blank" class="about-link-card">
+            <div class="about-link-icon" style="background:rgba(6,182,212,0.1);">✈️</div>
+            <div><span class="label">Telegram</span><span class="value">@ElyssaJuuuu</span></div>
+          </a>
+        </div>
+        <div class="testimonials" style="margin-top:1.5rem;">
+          <div class="testimonial reveal reveal-delay-2">
+            <p>"Alina fostered strong working relationships across departments. Her diligence and commitment to producing high-quality work were evident in every project."</p>
+            <div class="testimonial-author">— Imran Mohamad, Former Head of Marketing @ Kyber Network</div>
+          </div>
+          <div class="testimonial reveal reveal-delay-3">
+            <p>"Alina has a strong knack for organisation and a deep understanding of content strategy. She has a clear talent for engaging writing, particularly in blockchain."</p>
+            <div class="testimonial-author">— Hoang Giang, Editor Lead @ Cryptoday.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label">Career</div>
+    <h2 class="section-title">Work Experience</h2>
+    <p class="section-sub">Full-time and key contract roles across Web3 and traditional finance.</p>
+    <div class="timeline">
+
+      <!-- EBC -->
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <span class="tl-company">EBC Financial Group</span>
+            <span class="tl-date">02/2025 – 05/2026</span>
+          </div>
+          <div class="tl-role">Social Media &amp; Partnership Specialist</div>
+          <ul class="tl-bullets">
+            <li>Drove <strong>B2B partnership sales</strong> for forex/CFD products — pitched and closed deals with 20+ regional financial influencers and media partners across SEA and Middle East markets.</li>
+            <li>Led <strong>SEO-optimised content strategy</strong> across X/Twitter, LinkedIn, and Telegram, targeting retail traders and institutional audiences.</li>
+            <li>Managed end-to-end <strong>KOL partnership pipeline</strong>: negotiated contracts, tracked performance, and ensured FCA/ASIC-compliant promotional delivery.</li>
+            <li>Coordinated <strong>cross-functional campaign launches</strong> — webinars, trading competitions, and sponsorships — strengthening client acquisition funnels.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip">Forex Marketing</span>
+            <span class="chip">Partnership Sales</span>
+            <span class="chip">SEO</span>
+            <span class="chip">KOL Management</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FlowX -->
+      <div class="tl-item reveal reveal-delay-1">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <span class="tl-company">FlowX Finance (Consen Labs)</span>
+            <span class="tl-date">02/2024 – 08/2024</span>
+          </div>
+          <div class="tl-role">Marketing &amp; Business Development Specialist</div>
+          <ul class="tl-bullets">
+            <li>Spearheaded go-to-market strategies for <strong>3+ launchpad projects</strong>, doubling revenue in Q2 2024.</li>
+            <li>Closed and managed <strong>30+ ecosystem partnerships</strong> in the Sui network; AMAs with 1,000+ participants contributing to <strong>20% revenue increase</strong>.</li>
+            <li>Sold Suipiens promotional packages as BD Manager — maintained <strong>$2,000+/month recurring revenue</strong> during bear-market conditions.</li>
+            <li>Orchestrated VaporDAO ICO/IDO launch with 30–50 KOLs, raising <strong>111,100 SUI</strong>.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip">Sui Ecosystem</span>
+            <span class="chip">Business Development</span>
+            <span class="chip">Launchpad</span>
+            <span class="chip">KOL Partnerships</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kyber -->
+      <div class="tl-item reveal reveal-delay-2">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <span class="tl-company">Kyber Network</span>
+            <span class="tl-date">04/2023 – 12/2023</span>
+          </div>
+          <div class="tl-role">Social Media Specialist</div>
+          <ul class="tl-bullets">
+            <li>Restructured content across <strong>15 blockchain ecosystems</strong>, achieving a <strong>10× MAU increase</strong> in a bear market; Q3 2023 KPIs grew 40%.</li>
+            <li>Secured <strong>$1.5M ARB in grants</strong> — reached 500+ delegates, ranked <strong>21st of 97 protocols</strong> with 17,000 active wallets.</li>
+            <li>Generated <strong>$2M+ trading volume</strong> via Volatile Trading Mayhem Campaign → <strong>5th place DEX ranking</strong>.</li>
+            <li>Cut KOL payroll costs by <strong>30%</strong> through smart negotiation with 50+ global KOLs; 1,000+ whitelist registrations for KyberAI.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip">Arbitrum</span>
+            <span class="chip">DEX Marketing</span>
+            <span class="chip">Grants</span>
+            <span class="chip">Content Strategy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cryptoday -->
+      <div class="tl-item reveal reveal-delay-3">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <span class="tl-company">Cryptoday.com</span>
+            <span class="tl-date">04/2022 – 04/2023</span>
+          </div>
+          <div class="tl-role">News Editor</div>
+          <ul class="tl-bullets">
+            <li>Delivered <strong>1,000+ articles</strong> across web, print, and social; increased readership by <strong>50–75%</strong> on website and TikTok.</li>
+            <li>Awarded <strong>"Excellent News Editor of the Year"</strong> for reducing website complaints by 50%.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip">Blockchain Journalism</span>
+            <span class="chip">SEO Content</span>
+            <span class="chip">TikTok</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contracts row -->
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card" style="border-style:dashed;">
+          <div class="tl-header">
+            <span class="tl-company" style="color:var(--text-2);">Contract &amp; Freelance Roles</span>
+            <span class="tl-date">2024</span>
+          </div>
+          <div class="tl-role" style="color:var(--text-3);">Coin68 (News Editor) · Unicast (Community Manager) · Solanium (Content Writer)</div>
+          <ul class="tl-bullets">
+            <li>Published <strong>118 Web3 news articles</strong> for Coin68, Vietnam's #1 crypto media site.</li>
+            <li>Managed community channels &amp; content for Unicast (Web3 streaming protocol) and Solanium (Solana launchpad).</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label">Case Studies</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-sub">Campaign wins with real, auditable results.</p>
+    <div class="projects-grid">
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <span class="proj-emoji">🏛️</span>
+          <span class="proj-year">2023</span>
+        </div>
+        <div class="proj-role-tag">Social Media Specialist</div>
+        <div class="proj-title">KyberSwap STIP Proposal</div>
+        <div class="proj-company">Kyber Network</div>
+        <p class="proj-desc">Reached out to 500+ Arbitrum delegates and protocols to secure governance votes for KyberSwap's grant application — one of the most competitive rounds in the ecosystem.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">📊 Results</div>
+          <div class="proj-result-item"><span class="num">$1.5M ARB</span> in grants secured</div>
+          <div class="proj-result-item"><span class="num">17,000</span> active wallets participated</div>
+          <div class="proj-result-item"><span class="num">21st / 97</span> protocols ranked</div>
+        </div>
+        <a href="https://snapshot.org/#/arbitrumfoundation.eth" class="proj-link" target="_blank">View campaign ↗</a>
+      </div>
+
+      <div class="proj-card reveal reveal-delay-1">
+        <div class="proj-header">
+          <span class="proj-emoji">📉</span>
+          <span class="proj-year">2023</span>
+        </div>
+        <div class="proj-role-tag">Social Media Specialist</div>
+        <div class="proj-title">Volatile Trading Mayhem Campaign</div>
+        <div class="proj-company">Kyber Network</div>
+        <p class="proj-desc">Led a creative, meme-centric trading campaign with a viral content strategy that drove massive participation and repositioned KyberSwap's DEX ranking.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">📊 Results</div>
+          <div class="proj-result-item"><span class="num">$2M+</span> trading volume generated</div>
+          <div class="proj-result-item"><span class="num">5th place</span> DEX ranking achieved</div>
+          <div class="proj-result-item"><span class="num">19.5K views</span>, 57 retweets on campaign post</div>
+        </div>
+        <a href="https://blog.kyberswap.com/kyberswap-volatile-trading-mayhem/" class="proj-link" target="_blank">View campaign ↗</a>
+      </div>
+
+      <div class="proj-card reveal reveal-delay-2">
+        <div class="proj-header">
+          <span class="proj-emoji">🚀</span>
+          <span class="proj-year">2024</span>
+        </div>
+        <div class="proj-role-tag">Marketing Executive</div>
+        <div class="proj-title">VaporDAO ICO / IDO Launch</div>
+        <div class="proj-company">FlowX Finance</div>
+        <p class="proj-desc">Orchestrated the full ICO/IDO launch for VaporDAO on the Sui ecosystem — coordinating 30–50 top-tier KOLs and AMA events to maximise visibility and drive investments.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">📊 Results</div>
+          <div class="proj-result-item"><span class="num">111,100 SUI</span> raised at $0.05 per $SUI</div>
+          <div class="proj-result-item"><span class="num">30–50 KOLs</span> coordinated globally</div>
+          <div class="proj-result-item">All early funding goals met</div>
+        </div>
+        <a href="https://flowx.finance/launchpax/publicsale-pandora" class="proj-link" target="_blank">View launch ↗</a>
+      </div>
+
+      <div class="proj-card reveal reveal-delay-3">
+        <div class="proj-header">
+          <span class="proj-emoji">🤖</span>
+          <span class="proj-year">2023</span>
+        </div>
+        <div class="proj-role-tag">Social Media Specialist</div>
+        <div class="proj-title">KyberAI Campaign</div>
+        <div class="proj-company">Kyber Network</div>
+        <p class="proj-desc">Negotiated and managed a global network of KOLs across Africa and Europe to drive whitelist registrations while keeping costs significantly under budget.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">📊 Results</div>
+          <div class="proj-result-item"><span class="num">1,000+</span> whitelist registrations</div>
+          <div class="proj-result-item"><span class="num">30%</span> reduction in KOL payroll costs</div>
+          <div class="proj-result-item"><span class="num">50+</span> global KOLs managed</div>
+        </div>
+        <a href="https://blog.kyberswap.com/unleashing-the-power-of-kyberai-revolutionize-defi-trading/" class="proj-link" target="_blank">View campaign ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <span class="proj-emoji">💼</span>
+          <span class="proj-year">2024</span>
+        </div>
+        <div class="proj-role-tag">Business Development Manager</div>
+        <div class="proj-title">Suipiens Partnership Sales</div>
+        <div class="proj-company">FlowX Finance</div>
+        <p class="proj-desc">Sold and managed promotional packages for the Suipiens community platform, sustaining recurring partnership revenue and growing its appeal to Sui ecosystem projects in bear-market conditions.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">📊 Results</div>
+          <div class="proj-result-item"><span class="num">$2,000+/month</span> recurring revenue maintained</div>
+          <div class="proj-result-item">Bear-market resilient partnership pipeline</div>
+          <div class="proj-result-item">Community trusted as Sui's top ecosystem source</div>
+        </div>
+        <a href="https://suipiens.com" class="proj-link" target="_blank">View project ↗</a>
+      </div>
+
+      <div class="proj-card reveal reveal-delay-1">
+        <div class="proj-header">
+          <span class="proj-emoji">🎖️</span>
+          <span class="proj-year">2023–24</span>
+        </div>
+        <div class="proj-role-tag">Team Member · Marketing &amp; BD</div>
+        <div class="proj-title">Kaivest — Hackathon Wins</div>
+        <div class="proj-company">Solana Superteam / Kaivest</div>
+        <p class="proj-desc">Supported marketing and business development for Kaivest — connecting with VCs, Solana Superteam members, and ecosystem partners — winning two major competitive prizes.</p>
+        <div class="proj-results">
+          <div class="proj-results-title">🏆 Awards</div>
+          <div class="proj-result-item"><span class="num">1st Place</span> — Solana Hackathon Consumer 12</div>
+          <div class="proj-result-item"><span class="num">1st Place</span> — Winter Ideathon DeFi Category</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label">Toolkit</div>
+    <h2 class="section-title">Skills &amp; Tools</h2>
+    <p class="section-sub">What I bring to every project and partnership.</p>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <div class="skill-group-title"><span class="skill-group-icon">🚀</span>Growth Marketing</div>
+        <div class="skill-pills">
+          <span class="skill-pill">Social Media Strategy</span>
+          <span class="skill-pill">SEO</span>
+          <span class="skill-pill">Content Marketing</span>
+          <span class="skill-pill">Campaign Management</span>
+          <span class="skill-pill">Go-to-Market</span>
+          <span class="skill-pill">Community Growth</span>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-1">
+        <div class="skill-group-title"><span class="skill-group-icon">🤝</span>Sales &amp; Partnerships</div>
+        <div class="skill-pills">
+          <span class="skill-pill">B2B Partnership Development</span>
+          <span class="skill-pill">KOL Negotiation</span>
+          <span class="skill-pill">Influencer Outreach</span>
+          <span class="skill-pill">Proposal Writing</span>
+          <span class="skill-pill">Sponsorship Sales</span>
+          <span class="skill-pill">Business Development</span>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-2">
+        <div class="skill-group-title"><span class="skill-group-icon">⛓️</span>Web3 &amp; On-Chain</div>
+        <div class="skill-pills">
+          <span class="skill-pill">DeFi Ecosystems</span>
+          <span class="skill-pill">On-Chain Analytics</span>
+          <span class="skill-pill">Nansen.ai</span>
+          <span class="skill-pill">Dune Analytics</span>
+          <span class="skill-pill">SpotOnchain</span>
+          <span class="skill-pill">Tokenomics Awareness</span>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-3">
+        <div class="skill-group-title"><span class="skill-group-icon">📊</span>Analytics &amp; Data</div>
+        <div class="skill-pills">
+          <span class="skill-pill">Google Analytics</span>
+          <span class="skill-pill">Twitter/X Analytics</span>
+          <span class="skill-pill">Brand24</span>
+          <span class="skill-pill">RivalIQ</span>
+          <span class="skill-pill">Performance Tracking</span>
+          <span class="skill-pill">KPI Reporting</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-title"><span class="skill-group-icon">✍️</span>Content &amp; Copywriting</div>
+        <div class="skill-pills">
+          <span class="skill-pill">Copywriting</span>
+          <span class="skill-pill">Long-form Articles</span>
+          <span class="skill-pill">Blockchain Journalism</span>
+          <span class="skill-pill">Social Copy</span>
+          <span class="skill-pill">Canva</span>
+          <span class="skill-pill">ConvertKit</span>
+        </div>
+      </div>
+      <div class="skill-group reveal reveal-delay-1">
+        <div class="skill-group-title"><span class="skill-group-icon">📱</span>Platforms</div>
+        <div class="skill-pills">
+          <span class="skill-pill">X / Twitter</span>
+          <span class="skill-pill">LinkedIn</span>
+          <span class="skill-pill">Telegram</span>
+          <span class="skill-pill">Discord</span>
+          <span class="skill-pill">TikTok</span>
+          <span class="skill-pill">YouTube</span>
+          <span class="skill-pill">Hootsuite</span>
+          <span class="skill-pill">Notion</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── AWARDS ── -->
+<section id="awards">
+  <div class="section-inner">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title">Awards &amp; Achievements</h2>
+    <div class="awards-grid">
+      <div class="award-card reveal">
+        <div class="award-icon">🥇</div>
+        <div>
+          <div class="award-title">1st Place — Solana Hackathon Consumer 12</div>
+          <div class="award-detail">By Solana Superteam · Marketing &amp; BD for Kaivest</div>
+        </div>
+      </div>
+      <div class="award-card reveal reveal-delay-1">
+        <div class="award-icon">🥇</div>
+        <div>
+          <div class="award-title">1st Place — Winter Ideathon DeFi Category</div>
+          <div class="award-detail">Marketing &amp; BD for Kaivest</div>
+        </div>
+      </div>
+      <div class="award-card reveal reveal-delay-2">
+        <div class="award-icon">⭐</div>
+        <div>
+          <div class="award-title">Excellent News Editor of the Year</div>
+          <div class="award-detail">Cryptoday.com — Q4 recognition for quality &amp; complaint reduction</div>
+        </div>
+      </div>
+      <div class="award-card reveal reveal-delay-3">
+        <div class="award-icon">🏅</div>
+        <div>
+          <div class="award-title">Consolation Prize — GAKKEN Business Case Competition</div>
+          <div class="award-detail">International business strategy competition</div>
+        </div>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">🌏</div>
+        <div>
+          <div class="award-title">Top 18 Mentee — FemaLEAD 2021</div>
+          <div class="award-detail">Top 5 ASEAN Selected Project</div>
+        </div>
+      </div>
+      <div class="award-card reveal reveal-delay-1">
+        <div class="award-icon">📋</div>
+        <div>
+          <div class="award-title">Project Leader — Company Insider Season 03</div>
+          <div class="award-detail">Top 2 Vietnam Online Career Fair</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label" style="justify-content:center;">Let's Work Together</div>
+    <h2 class="section-title reveal">Ready to grow your project?</h2>
+    <p class="section-sub reveal reveal-delay-1">
+      Whether you need a Web3 partnership strategy, a KOL campaign, or SEO-driven content —
+      let's talk about what we can build together.
+    </p>
+    <div class="contact-buttons reveal reveal-delay-2">
+      <a href="mailto:alina.chu0201@gmail.com" class="btn-primary">✉️ Email Me</a>
+      <a href="https://www.linkedin.com/in/alina-chu-marketing-specialist/" target="_blank" class="btn-outline">💼 LinkedIn</a>
+      <a href="https://helpful-tribute-728663.framer.app/" target="_blank" class="btn-outline">📁 Old Portfolio</a>
+    </div>
+    <div class="social-row reveal reveal-delay-3">
+      <a href="https://x.com/alinachu2512" target="_blank" class="social-link" title="X / Twitter">𝕏</a>
+      <a href="https://t.me/ElyssaJuuuu" target="_blank" class="social-link" title="Telegram">✈️</a>
+      <a href="https://www.linkedin.com/in/alina-chu-marketing-specialist/" target="_blank" class="social-link" title="LinkedIn">in</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Alina Huong Chu · Web3 Growth Marketing &amp; Partnership Specialist</p>
+  <p style="margin-top:0.3rem;">alina.chu0201@gmail.com · <a href="#hero">Back to top ↑</a></p>
+</footer>
+
+<script>
+  // ── Scroll reveal ──
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => revealObserver.observe(el));
+
+  // ── Counter animation ──
+  function animateCounter(el) {
+    const target = parseFloat(el.dataset.target);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const duration = 1800;
+    const start = performance.now();
+    const isDecimal = target % 1 !== 0;
+
+    function update(now) {
+      const elapsed = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - elapsed, 3);
+      const value = eased * target;
+      el.textContent = prefix + (isDecimal ? value.toFixed(1) : Math.floor(value)) + suffix;
+      if (elapsed < 1) requestAnimationFrame(update);
+      else el.textContent = prefix + (isDecimal ? target.toFixed(1) : target) + suffix;
+    }
+    requestAnimationFrame(update);
+  }
+
+  const counters = document.querySelectorAll('.stat-number[data-target]');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting && !e.target.dataset.animated) {
+        e.target.dataset.animated = true;
+        animateCounter(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => counterObserver.observe(el));
+
+  // ── Nav shrink on scroll ──
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      navbar.style.padding = '0.65rem 2.5rem';
+      navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.4)';
+    } else {
+      navbar.style.padding = '1rem 2.5rem';
+      navbar.style.boxShadow = 'none';
+    }
+  }, { passive: true });
+
+  // ── Smooth active nav link ──
+  const sections = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-links a');
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => {
+          l.style.color = l.getAttribute('href') === '#' + e.target.id
+            ? 'var(--cyan-light)' : '';
+        });
+      }
+    });
+  }, { threshold: 0.5 });
+  sections.forEach(s => sectionObserver.observe(s));
+</script>
+</body>
+</html>
